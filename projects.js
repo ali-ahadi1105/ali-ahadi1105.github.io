@@ -1,20 +1,20 @@
 // برای افزودن نمونه، یک مورد را کپی کنید و id یکتا بدهید. راهنما در README.md است.
 // اولین عکس جلد است. اگر عکس ندارید، کل فیلد images را حذف کنید.
 const projects = [
-{
+  {
     id: 'nimbus',
     repo: 'Nimbus-crm',
     title: 'Nimbus CRM',
     category: {fa:'مدیریت مشتریان', en:'Customer management'},
     summary: {
-      fa:'فضای کار تیم فروش برای پیگیری مشتریان، جابه‌جایی فرصت‌های فروش بین مراحل و مشاهدهٔ گزارش‌ها.',
-      en:'A sales workspace that connects customer records, a visual deal pipeline and team reports.'
+      fa:'معماری بک‌اند و داشبورد مدیریت مشتریان با پیگیری ۷ مرحلهٔ فروش، سوابق مشتری و گزارش‌گیری درآمد.',
+      en:'Full-stack CRM with structured customer records, a 7-stage deal pipeline, and revenue analytics.'
     },
     details: {
-      fa:'کارشناس فروش می‌تواند سوابق مشتری را در پنل کناری ببیند و کارت هر فرصت را بین هفت مرحلهٔ فروش جابه‌جا کند. داشبورد و گزارش‌ها با داده‌های نمونه، توزیع سرنخ‌ها و روند درآمد را نمایش می‌دهند.',
-      en:'Sales reps can open a customer’s history without leaving the list, then drag an opportunity through seven pipeline stages. The dashboard uses sample data to show revenue trends and the distribution of leads.'
+      fa:'مدل‌سازی داده‌های مشتری، فرصت‌های فروش و تاریخچهٔ تعاملات با TypeScript و Next.js. کارشناس فروش سوابق مشتری را در پنل کناری می‌بیند و فرصت‌ها را بین هفت مرحلهٔ فروش جابه‌جا می‌کند.',
+      en:'Built with TypeScript and Next.js around typed customer, deal, and activity models. Sales reps inspect customer history in a side panel, move opportunities across seven pipeline stages, and track lead distribution and revenue trends.'
     },
-    stack: ['React','TypeScript','Next.js','Tailwind CSS'],
+    stack: ['TypeScript','Next.js','React','Tailwind CSS'],
     color: '#8d86ef', mobile: 'nimbus13.webp',
     images: [
       ['nimbus1.webp','داشبورد فروش','Sales overview'],
@@ -25,20 +25,20 @@ const projects = [
       ['nimbus13.webp','سوابق فعالیت در موبایل','Mobile activity log']
     ]
   },
-    {
+  {
     id: 'nova',
     repo: 'Novacommerce',
     title: 'NovaCommerce',
     category: {fa:'فروشگاه آنلاین', en:'E-commerce'},
     summary: {
-      fa:'از جست‌وجوی محصول و مقایسهٔ گزینه‌ها تا پرداخت چندمرحله‌ای و بررسی فروش در پنل مدیریت.',
-      en:'A storefront with live product search, a multi-step checkout and a dashboard for tracking orders and revenue.'
+      fa:'فروشگاه آنلاین با اعتبارسنجی کد تخفیف و ثبت سفارش سمت سرور روی Prisma و SQLite به همراه پنل فروش.',
+      en:'E-commerce platform with server-side coupon validation, persistent order workflows in Prisma/SQLite, and sales analytics.'
     },
     details: {
-      fa:'خریدار می‌تواند محصولات را فیلتر کند، مشخصات هر مدل را ببیند و سبد خریدش را برای مراجعهٔ بعد نگه دارد. هنگام ثبت سفارش، سرور کد تخفیف را بررسی و سفارش را در پایگاه داده ذخیره می‌کند. پرداخت در این پروژه شبیه‌سازی شده است.',
-      en:'Customers can filter the catalog, inspect variants and return to a saved cart. At checkout, the server validates the coupon and saves the order. The payment step is simulated. The admin view breaks down order status and best-selling products.'
+      fa:'مدیریت سبد خرید با Zustand و ثبت سفارش با بررسی سمت سرور روی Prisma و SQLite (اعتبارسنجی کد تخفیف و ذخیرهٔ سفارش؛ بخش پرداخت شبیه‌سازی شده است). پنل مدیریت وضعیت سفارش‌ها و پرفروش‌ترین کالاها را گزارش می‌دهد.',
+      en:'Combines Zustand client state with server-side order endpoints backed by Prisma and SQLite. At checkout, the server validates coupon codes and persists orders (payment is simulated), while the admin view aggregates order status and top-selling items.'
     },
-    stack: ['Next.js','TypeScript','Prisma','Zustand','SQLite'],
+    stack: ['Next.js','TypeScript','Prisma','SQLite','Zustand'],
     color: '#efac45', mobile: 'nova30.webp',
     images: [
       ['nova1.webp','ویترین فروشگاه','Storefront'],
@@ -55,12 +55,12 @@ const projects = [
     title: {fa:'راهنمای کسب‌وکارها', en:'Business Directory'},
     category: {fa:'وب‌اپلیکیشن فارسی', en:'Persian web app'},
     summary: {
-      fa:'جست‌وجوی کسب‌وکارهای ایرانی بر اساس شهر و صنف، با صفحهٔ اختصاصی و پنل مدیریت اطلاعات.',
-      en:'A Persian directory with city and category filters, business profiles and an admin console.'
+      fa:'پلتفرم جست‌وجوی کسب‌وکارها با کوئری‌های فیلترشده، کنترل دسترسی مبتنی بر نقش و پنل مدیریت با Prisma.',
+      en:'RTL directory platform featuring filtered city/category queries, role-based access control, and a Prisma-backed admin console.'
     },
     details: {
-      fa:'کاربر از صفحهٔ جست‌وجو به فهرست نتایج و سپس به اطلاعات تماس هر کسب‌وکار می‌رسد. مدیر می‌تواند دسته‌بندی‌ها و مشخصات کسب‌وکار را ویرایش کند. رابط راست‌به‌چپ برای موبایل و دسکتاپ طراحی شده است.',
-      en:'Visitors can narrow results by city and category and open a listing for contact details. Administrators manage business profiles and categories through role-based controls. The right-to-left layout adapts to desktop and mobile.'
+      fa:'ساخته‌شده با Next.js، TypeScript، Prisma و SQLite برای جست‌وجوی کسب‌وکارها بر اساس شهر و صنف. مدیران با کنترل دسترسی مبتنی بر نقش (RBAC) دسته‌بندی‌ها و اطلاعات تماس کسب‌وکارها را مدیریت می‌کنند.',
+      en:'Built with Next.js, TypeScript, Prisma, and SQLite. Visitors filter listings by city and category, while administrators manage categories and business records through role-based access controls.'
     },
     stack: ['Next.js','TypeScript','Prisma','SQLite','Tailwind CSS'],
     color: '#59b6d6', mobile: 'directory10.webp',
@@ -76,17 +76,62 @@ const projects = [
   {
     id:'taskflow', repo:'HelpDesk', title:'TaskFlow',
     illustration:'taskflow.svg',
-    category:{fa:'مدیریت پروژه',en:'Project management'},
-    summary:{fa:'فضای کار تیمی با نقش‌های کاربری، برد وظایف، مهلت تحویل و تاریخچهٔ تغییرات.',en:'Team workspaces with role-based access, task boards, due dates and an activity history.'},
-    details:{fa:'رابط React با API مبتنی بر NestJS ارتباط دارد. اعضای تیم می‌توانند وظایف را به افراد محول کنند، اولویت تعیین کنند و برای هر کار نظر بگذارند.',en:'A React client connects to a NestJS API. Team members can assign tasks, set priorities and discuss each task in its own comment thread.'},
-    stack:['NestJS','React','PostgreSQL','Redis','Prisma']
+    category:{fa:'بک‌اند و مدیریت پروژه',en:'Backend & Project management'},
+    summary:{fa:'API مبتنی بر NestJS، PostgreSQL، Redis و Prisma با کنترل دسترسی مبتنی بر نقش و تاریخچهٔ رویدادها.',en:'NestJS, PostgreSQL, Redis, and Prisma backend with role-based access control, task workflows, and activity logs.'},
+    details:{fa:'معماری ماژولار NestJS متصل به PostgreSQL (با Prisma) و Redis که به کلاینت React سرویس می‌دهد؛ شامل مدیریت نقش‌های کاربری، اولویت‌بندی وظایف، مهلت تحویل و ثبت تاریخچهٔ تغییرات.',en:'A modular NestJS API backed by PostgreSQL (Prisma) and Redis serving a React client. Implements role-based permissions, task assignment, priorities, due dates, and persistent activity threads.'},
+    stack:['NestJS','PostgreSQL','Redis','Prisma','React']
   },
   {
     id:'notebook', repo:'notebookAI', title:'NotebookAI',
     illustration:'notebook.svg',
-    category:{fa:'هوش مصنوعی',en:'AI applications'},
-    summary:{fa:'دفترچهٔ پژوهش دوزبانه برای پرسش از اسناد، مشاهدهٔ ارجاع به متن و تولید یادداشت.',en:'A bilingual research notebook for asking questions about documents, reviewing citations and generating notes.'},
-    details:{fa:'کاربر فایل یا نشانی وب را به هر دفترچه اضافه می‌کند. رابط سه‌ستونه امکان مرور منابع، گفت‌وگو و بررسی یادداشت‌ها را در کنار هم فراهم می‌کند.',en:'Users add files or web pages to a notebook. A three-pane interface keeps sources, conversation and study notes side by side.'},
+    category:{fa:'هوش مصنوعی و RAG',en:'AI & RAG'},
+    summary:{fa:'دفترچهٔ پژوهش دوزبانه با پایپ‌لاین RAG برای پرسش از اسناد، ارجاع دقیق به منبع و تولید یادداشت.',en:'Bilingual research notebook using a RAG pipeline for document Q&A, source-grounded citations, and note synthesis.'},
+    details:{fa:'کاربر فایل یا نشانی وب را به دفترچه اضافه می‌کند و سیستم با بازیابی اطلاعات مبتنی بر RAG پاسخ‌ها را همراه با ارجاع به متن اصلی و در رابط سه‌ستونه تولید می‌کند.',en:'Ingests documents and web URLs into notebooks, retrieving relevant context via a RAG pipeline to generate grounded answers with inline source citations.'},
     stack:['Next.js','TypeScript','Prisma','RAG']
+  },
+  {
+    id: 'nestjs-nats',
+    repo: 'nestjs-nats-example',
+    title: 'NestJS NATS Microservices',
+    category: {fa:'میکروسرویس و صف پیام', en:'Backend & Microservices'},
+    summary: {
+      fa:'معماری میکروسرویس با NestJS و NATS شامل API Gateway و سرویس‌های مجزای کاربران و پرداخت در Docker.',
+      en:'Event-driven NestJS microservices architecture using NATS messaging, an HTTP API gateway, and Docker Compose.'
+    },
+    details: {
+      fa:'جداسازی سرویس‌ها به سه بخش http-api-gateway، users-microservice و payments-microservice با ارتباط ناهمزمان از طریق NATS و اجرای یکپارچه با Docker Compose.',
+      en:'Separates concerns into an HTTP API gateway (http-api-gateway) and isolated users-microservice and payments-microservice workers communicating over NATS, orchestrated with Docker Compose.'
+    },
+    stack: ['NestJS','NATS','TypeScript','Docker']
+  },
+  {
+    id: 'agentic-research',
+    repo: 'Agentic-Research-Intelligence-Platform',
+    title: 'Agentic Research Platform',
+    category: {fa:'پلتفرم ایجنت و بک‌اند', en:'AI Agents & Backend'},
+    summary: {
+      fa:'پلتفرم پژوهش مبتنی بر ایجنت‌های هوش مصنوعی با TypeScript، Prisma، mini-services و استقرار Docker/Nginx/Caddy.',
+      en:'Agentic research intelligence platform built with TypeScript, Prisma, mini-services, and containerized Nginx/Caddy deployment.'
+    },
+    details: {
+      fa:'ترکیب سرویس‌های کوچک (mini-services)، لایهٔ داده با Prisma و پیکربندی کامل استقرار شامل Dockerfile، docker-compose، Caddyfile و nginx.conf برای اجرای پایدار جریان‌های پژوهشی.',
+      en:'Combines modular mini-services, a Prisma persistence layer, and production-ready container orchestration (Dockerfile, docker-compose, Caddy, and Nginx) to run multi-step agentic research workflows.'
+    },
+    stack: ['TypeScript','Next.js','Prisma','Docker','Nginx']
+  },
+  {
+    id: 'go-todo-cli',
+    repo: 'go-todo-cli',
+    title: 'Go Todo CLI',
+    category: {fa:'ابزار خط فرمان با Go', en:'Go CLI'},
+    summary: {
+      fa:'ابزار خط فرمان سبک به زبان Go با ساختار ماژولار برای مدیریت وظایف و ذخیره‌سازی محلی در JSON.',
+      en:'Lightweight, modular command-line task manager written in Go with structured command parsing and JSON persistence.'
+    },
+    details: {
+      fa:'پیاده‌سازی تفکیک‌شده در فایل‌های main.go، command.go، todo.go و storage.go همراه با Makefile برای کامپایل و مدیریت وظایف از طریق ترمینال.',
+      en:'Structured across command parsing, domain logic, and storage layers (main.go, command.go, todo.go, storage.go) with a Makefile and local JSON persistence.'
+    },
+    stack: ['Go','CLI','JSON']
   }
 ]
