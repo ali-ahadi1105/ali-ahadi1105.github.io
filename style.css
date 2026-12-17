@@ -1330,12 +1330,18 @@ dialog[open] {
 }
 #shipper {
   width: 82%;
+  max-width: 100%;
+  min-width: 0;
   gap: 14px;
+}
+#shipper > * {
+  min-width: 0;
 }
 #shipper pre {
   margin: 0;
   font: clamp(11px, 1.2vw, 16px)/1.8 monospace;
   white-space: pre-wrap;
+  overflow-wrap: anywhere;
   color: #baf764;
   min-height: 6em;
 }

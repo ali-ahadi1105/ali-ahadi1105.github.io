@@ -65,6 +65,7 @@ function page(n) {
 all('.glass button').forEach((b, i) => (b.onclick = () => page(i)))
 page(0)
 const hold = $('#hold'),
+  holdLabel = hold.querySelector('span'),
   dots = $('#dots'),
   dc = dots.getContext('2d')
 let start = 0,
@@ -83,7 +84,7 @@ function field(now) {
   }
   let done = fired && now - fired < 1700
   hold.classList.toggle('done', !!done)
-  hold.firstChild.textContent = done ? 'Deployed!' : start ? Math.round(f * 100) + '%' : 'Hold to deploy'
+  holdLabel.textContent = done ? 'Deployed!' : start ? Math.round(f * 100) + '%' : 'Hold to deploy'
   hold.style.setProperty('--fill', f * 100 + '%')
   dc.clearRect(0, 0, 900, 720)
   for (let i = 0; i < 850; i++) {
